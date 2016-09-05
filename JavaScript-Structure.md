@@ -1,4 +1,4 @@
-````js
+````txt
 /js/
     core.js
     input-v5.js
