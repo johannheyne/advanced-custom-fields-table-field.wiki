@@ -2,11 +2,11 @@ The Pro version of the plugin is based on the script of the free version. The sc
 
 ````txt
 /js/
-    core.js
-    input-v5.js
+    core.js // inits ACFTableField and extend it ACFTableField.core
+    input-v5.js // ACFTableField.main
 /modules/
     module_name/
-        script.js
+        script.js // ACFTableField.module_name
 ````
 
 `var ACFTableField = {};`
