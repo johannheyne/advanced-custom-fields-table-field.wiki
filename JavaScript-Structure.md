@@ -1,4 +1,4 @@
-The Pro version of the plugin just extends a script with the same functionality of the free version. The script of the free version is provided with actions and filters, similar to how it is handled in WordPress with PHP. Every pro feature is an single module that extends the basic free version using actions and filters. On this basis, the plugin can also be extended by external add ons.
+The Pro version of the plugin just extends a script with the same functionality of the free version. This basic script is provided with actions and filters, similar to how it is handled in WordPress with PHP. Every pro feature is an own module that extends the basic script using actions and filters. On this basis, the plugin can also be extended by external add ons.
 
 ````txt
 /js/
@@ -6,6 +6,7 @@ The Pro version of the plugin just extends a script with the same functionality 
     main.js
 /modules/
     module_name/
+        init.php
         script.js
 ````
 
