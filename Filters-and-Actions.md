@@ -15,7 +15,7 @@ Example:
 ````js
 ACFTableField.core.add_action( 'main', 'table_render_end', function( param ) {
     
-    // Do something after the table was rendered. Use some given parameter.
+    // Do something after the table was rendered in main-v5.js. May use some given parameter.
 } );
 ````
 * **part** _string_  
