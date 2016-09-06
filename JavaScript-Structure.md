@@ -16,12 +16,12 @@ The script `core.js` loads first by `acf-table-v5.php acf_field_table::input_enq
 
 `var ACFTableField = {}`
 
-The core script `core.js`, the main script `input-v5.js` and all module scripts extending this property `ACFTableField`.
+The core script `js/core.js`, the main script `js/input-v5.js` and all module scripts extending this property `ACFTableField`.
 
 ````js
 ACFTableField.core = new ACFTableFieldCore();
 ACFTableField.main = new ACFTableFieldMain();
-ACFTableField.custom_module = new ACFTableFieldCustomModel();
+ACFTableField.module_name = new ACFTableFieldModuleName();
 ````
 
 ## core.js
@@ -34,4 +34,3 @@ ACFTableField.core.add_action( part, action, callback );
 ACFTableField.core.do_filter( part, filter, value );
 ACFTableField.core.add_filter( part, filter, callback );
 ````
-
