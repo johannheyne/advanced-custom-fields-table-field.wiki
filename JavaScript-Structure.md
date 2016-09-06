@@ -45,7 +45,8 @@ The scripts of the modules are registered in their init.php `modules/{module_nam
 
 ## The Global Property `ACFTableFieldModules`
 
-To let the main script know about the modules, they are registering by their folder names in an global propery `ACFTableFieldModules = ['module_1','module_2']` in `acf-table-v5.php acf_field_table::init_modules()`.
+The modules are registered in a global property `ACFTableFieldModules = ['module_1','module_2']` 
+_`acf-table-v5.php acf_field_table::init_modules()`._
 
 ## Initializing of the Scripts
 
