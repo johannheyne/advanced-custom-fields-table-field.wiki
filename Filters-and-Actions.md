@@ -11,6 +11,7 @@ ACFTableField.core.add_filter( part, filter, callback );
 
 ### add_action( part, action, callback )
 
+Example:
 ````js
 ACFTableField.core.add_action( 'main', 'table_render_end', function( param ) {
     
