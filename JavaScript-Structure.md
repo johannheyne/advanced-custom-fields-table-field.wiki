@@ -36,3 +36,10 @@ ACFTableField.core.add_action( part, action, callback );
 ACFTableField.core.do_filter( part, filter, value );
 ACFTableField.core.add_filter( part, filter, callback );
 ````
+
+## Registering Scripts
+
+The `js/core.js`and `js/main-v5.js`scripts are registered by `acf-table-v5.php` `acf_field_table::input_enqueue_scripts();`
+
+The scripts of the modules are registered in their init.php `modules/{module_name}/init.php` which are loaded in `acf_field_table::init_modules()`.
+
