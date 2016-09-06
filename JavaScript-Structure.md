@@ -41,7 +41,7 @@ ACFTableField.core.add_filter( part, filter, callback );
 
 The `js/core.js`and `js/main-v5.js`scripts are registered by:
 ````js
-// /acf-table-v5.php, class acf_field_table::input_enqueue_scripts()
+/acf-table-v5.php, class acf_field_table::input_enqueue_scripts()
 ````
 
 The scripts of the modules are registered in their init.php `modules/{module_name}/init.php` which are loaded in:
