@@ -10,7 +10,19 @@ The Pro version of the plugin just based on a script with the same functionality
         script.js
 ````
 
-The script `core.js` loads first and initializes the global plugin variable `ACFTableField`. The Core script, the main script and all modules extend this variable.
+## The Main pProperty
+
+The script `core.js` loads first and initializes the global plugin variable `ACFTableField`.
+
+`var ACFTableField = {}`
+
+The Core script, the main script and all modules extend this variable.
+
+````js
+ACFTableField.core = new ACFTableFieldCore();
+ACFTableField.main = new ACFTableFieldMain();
+ACFTableField.custom_module = new ACFTableFieldCustomModel();
+````
 
 ## core.js
 
