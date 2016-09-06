@@ -49,5 +49,4 @@ To let the main script know about the modules, they are registering by their fol
 
 ## Initializing of the Scripts
 
-Before the main script `js/main-v5.js` can do its work, all other module scripts must be initialized to add their filters and actions. Before the main script initialize in `ACFTableField.main.init_main()` it waits for all module scripts in `ACFTableField.main.init_modules()` to be loaded and initialized. `ACFTableField.main.init_modules()` uses the global propery `ACFTableFieldModules`.
-
+Before the main script `js/main-v5.js` can do its work, all other module scripts must be initialized to add their filters and actions. Before the main script initialize it self in `ACFTableField.main.init_main()` it waits for all module scripts registered in `ACFTableFieldModules` to be loaded and then initialized at `ACFTableField.main.init_modules()`.
