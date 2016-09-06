@@ -14,7 +14,7 @@ The Pro version of the plugin just based on a script `js/main-v5.js` with the sa
 
 ## The Plugins Main Property
 
-The script `core.js` loads first by `acf-table-v5.php acf_field_table::input_enqueue_scripts();` and initializes the global plugin variable `ACFTableField`.  
+The script `core.js` is loading first (`acf-table-v5.php acf_field_table::input_enqueue_scripts();`) and initializes the global plugin variable `ACFTableField`.  
 
 `var ACFTableField = {}`
 
