@@ -16,7 +16,7 @@ The script `core.js` loads first by `acf-table-v5.php acf_field_table::input_enq
 
 `var ACFTableField = {}`
 
-The Core script, the main script and all modules extend this variable.
+The core script `core.js`, the main script `input-v5.js` and all module scripts extending this propertie.
 
 ````js
 ACFTableField.core = new ACFTableFieldCore();
