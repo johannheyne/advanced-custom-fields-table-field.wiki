@@ -55,10 +55,12 @@ The scripts of the modules are registered in their init.php `modules/{module_nam
 
 ## The Global Property `ACFTableFieldModules`
 
-All modules which contain a `script.js` file are added to the global property `ACFTableFieldModules` by their folder names.
+All modules which contain a `script.js` file are added to the global property `ACFTableFieldModules` by their folder names:
 ````js
-// @see: acf-table-v5.php, acf_field_table::init_modules()
 ACFTableFieldModules = ['module_1','module_2'];
+// File: acf-table-v5.php
+// Class: acf_field_table
+// Methode: init_modules
 ````
 
 ## Initializing of the Scripts
