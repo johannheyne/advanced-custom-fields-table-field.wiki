@@ -43,7 +43,7 @@ The `js/core.js`and `js/main-v5.js`scripts are registered by `acf-table-v5.php` 
 
 The scripts of the modules are registered in their init.php `modules/{module_name}/init.php` which are loaded in `acf-table-v5.php acf_field_table::init_modules()`.
 
-## The Global Property ACFTableFieldModules
+## The Global Property `ACFTableFieldModules`
 
 To let the main script know about the modules, they are registering by their folder names in an global propery `ACFTableFieldModules = ['module_1','module_2']` in `acf-table-v5.php acf_field_table::init_modules()`.
 
