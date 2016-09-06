@@ -10,7 +10,7 @@ The Pro version of the plugin just based on a script with the same functionality
         script.js
 ````
 
-## The Main pProperty
+## The Plugins Main Property
 
 The script `core.js` loads first and initializes the global plugin variable `ACFTableField`.
 
