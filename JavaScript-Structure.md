@@ -12,7 +12,7 @@ The Pro version of the plugin just based on a script with the same functionality
 
 ## The Plugins Main Property
 
-The script `core.js` loads first and initializes the global plugin variable `ACFTableField`.
+The script `core.js` loads first and initializes the global plugin variable `ACFTableField`.  
 acf-table-v5.php `acf_field_table::input_enqueue_scripts();`
 
 `var ACFTableField = {}`
