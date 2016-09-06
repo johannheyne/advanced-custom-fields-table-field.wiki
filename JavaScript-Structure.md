@@ -1,11 +1,11 @@
 ## The Basic Structure
 
-The Pro version of the plugin just based on a script with the same functionality of the free version. This basic script is provided with actions and filters, similar to how it is handled in WordPress with PHP. Every pro feature is an own module that extends the basic script using actions and filters. On this basis, the plugin can also be extended by external add ons.
+The Pro version of the plugin just based on a script `js/main-v5.js` with the same functionality of the free version. This basic script is provided with actions and filters, similar to how it is handled in WordPress with PHP. Every Pro feature is an own module `modules/{module_name}/script.js` that extends the basic script using actions and filters.
 
 ````txt
 /js/
     core.js
-    main.js
+    main-v5.js
 /modules/
     module_name/
         init.php
@@ -18,7 +18,7 @@ The script `core.js` loads first by `acf-table-v5.php acf_field_table::input_enq
 
 `var ACFTableField = {}`
 
-The core script `js/core.js`, the main script `js/input-v5.js` and all module scripts extending this property `ACFTableField`.
+The core script `js/core.js`, the main script `js/main-v5.js` and all module scripts extending this property `ACFTableField`.
 
 ````js
 ACFTableField.core = new ACFTableFieldCore();
