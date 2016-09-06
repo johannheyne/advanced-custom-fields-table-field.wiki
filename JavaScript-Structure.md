@@ -1,6 +1,6 @@
 ## The Basic Structure
 
-The Pro version of the plugin just based on a script `js/main-v5.js` with the same functionality of the free version. This main script `js/main-v5.js` is provided with actions and filters, similar to how it is handled in WordPress with PHP. Every Pro feature is an own module `modules/{module_name}/script.js` that extends the basic script using actions and filters.
+The Pro version of the plugin just based on a script `/js/main-v5.js` with the same functionality of the free version. This main script `/js/main-v5.js` is provided with actions and filters, similar to how it is handled in WordPress with PHP. Every Pro feature is an own module `/modules/{module_name}/script.js` that extends the basic script using actions and filters.
 
 ````txt
 /js/
