@@ -37,9 +37,17 @@ ACFTableField.core.do_filter( part, filter, value );
 ACFTableField.core.add_filter( part, filter, callback );
 ````
 
-## Registering Scripts
+## Registering of the Scripts
 
 The `js/core.js`and `js/main-v5.js`scripts are registered by `acf-table-v5.php` `acf_field_table::input_enqueue_scripts();`
 
-The scripts of the modules are registered in their init.php `modules/{module_name}/init.php` which are loaded in `acf_field_table::init_modules()`.
+The scripts of the modules are registered in their init.php `modules/{module_name}/init.php` which are loaded in `acf-table-v5.php acf_field_table::init_modules()`.
+
+## The Global Property ACFTableFieldModules
+
+To let the main script know about the modules, they are registering by their folder names in an global propery `ACFTableFieldModules = ['module_1','module_2']` in `acf-table-v5.php acf_field_table::init_modules()`.
+
+## Initializing of the Scripts
+
+Before the main script `js/main-v5.js` can do its work, all other module scripts must be initialized to add their filters and actions. Before the main script initialize in `ACFTableField.main.init_main()` it waits for all module scripts in `ACFTableField.main.init_modules()` to be loaded and initialized. `ACFTableField.main.init_modules()` uses the global propery `ACFTableFieldModules`.
 
