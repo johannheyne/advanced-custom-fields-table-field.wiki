@@ -19,9 +19,9 @@ ACFTableField.core.add_action( 'main', 'table_render_end', function( param ) {
     // May use some given parameter.
 } );
 ````
-* **part** _string_  
+* **part** `string` _required_  
   `ACFTableField[{part_name}]`  
    The action must defined in the part, where the action is provided. The actions of a part are stored in the property `ACFTableField[{part_name}].actions`
-* **action** _string_  
+* **action** `string` _required_  
     The name of the action.
-* **callback** _function_
+* **callback** `function` _required_  
