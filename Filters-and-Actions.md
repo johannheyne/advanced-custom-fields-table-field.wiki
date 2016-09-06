@@ -9,8 +9,17 @@ ACFTableField.core.do_filter( part, filter, value );
 ACFTableField.core.add_filter( part, filter, callback );
 ````
 
-### do_action( part, action, param = 'undefined' )
+### add_action( part, action, callback )
+
+````js
+ACFTableField.core.add_action( 'main', 'table_render_end', function( param ) {
+    
+    // Do something after the table was rendered. Use some given parameter.
+} );
+````
 * **part** _string_  
-  `ACFTableField[{part_name}]`
+  `ACFTableField[{part_name}]`  
+   The action must defined in the part, where the action is provided. The actions of a part are stored in the property `ACFTableField[{part_name}].actions`
 * **action** _string_
-* **param** _string/array_
+    The name of the action.
+* **callback** _function_
