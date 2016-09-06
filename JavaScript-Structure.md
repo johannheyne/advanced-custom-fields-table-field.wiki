@@ -23,18 +23,6 @@ ACFTableField.core = new ACFTableFieldCore();
 ACFTableField.main = new ACFTableFieldMain();
 ACFTableField.module_name = new ACFTableFieldModuleName();
 ````
-
-## core.js
-
-The `/js/core.js` provides the functionality of the actions and filters.
-
-````js
-ACFTableField.core.do_action( part, action, param = 'undefined' );
-ACFTableField.core.add_action( part, action, callback );
-ACFTableField.core.do_filter( part, filter, value );
-ACFTableField.core.add_filter( part, filter, callback );
-````
-
 ## Registering of the Scripts
 
 The `/js/core.js`and `/js/main-v5.js`scripts are registered by:
