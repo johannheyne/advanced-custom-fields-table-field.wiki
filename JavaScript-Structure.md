@@ -50,9 +50,9 @@ The scripts of the modules are registered in their init.php `modules/{module_nam
 
 ## Initializing
 
-Before the main script `/js/main-v5.js` can do its work, all other module scripts must be loaded and initialized to add their filters and actions. All modules which contain a `script.js` file are added to the global property `ACFTableFieldModules` by their folder names in:
+Before the main script `/js/main-v5.js` can do its work, all other module scripts must be loaded and initialized to add their filters and actions. To let the main script know about the modules which contain a `script.js` file, they are added to the global property `ACFTableFieldModules` by their folder names in:
 ````js
+"/acf-table-v5.php", class acf_field_table::input_enqueue_scripts()
 ACFTableFieldModules = ['module_1','module_2'];
-"/acf-table-v5.php", class acf_field_table::init_modules()
 ````
 Before the main script initialize it self in `ACFTableField.main.init_main()` it waits for all module scripts registered in `ACFTableFieldModules` to be loaded and then initialized at `ACFTableField.main.init_modules()`.
